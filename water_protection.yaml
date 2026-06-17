@@ -42,7 +42,7 @@ wifi:
     # Enable fallback hotspot (captive portal) in case wifi connection fails
     ap:
         ssid: "Kitchen Water Protector"
-        password: "i0LKH55i7Ltb"
+        password: !secret fallback_password
 
 captive_portal:
 
